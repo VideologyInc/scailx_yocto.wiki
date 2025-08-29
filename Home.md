@@ -1,1 +1,1 @@
-Welcome to the scailx_yocto wiki!
+SCAILX Usage Wiki 
